@@ -1,0 +1,55 @@
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+.temp/
+.temp_cache/
+.cache/
+.next/
+out/
+
+# Optional runtime files
+*.local
+.env
+.env.*           # Allow different env files per environment
+
+# Editor directories and files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Specific to Vite (React frontend)
+client/.vite/
+client/node_modules/
+client/dist/
+client/.env*
+
+# Specific to Express (backend)
+server/node_modules/
+server/dist/
+server/.env*
+
+
